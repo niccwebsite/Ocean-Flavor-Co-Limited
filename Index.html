@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>瀚洋海味有限公司 Ocean Flavor Co., Limited — 珍饈海味 · 滋補禮盒 · 佳釀專門店</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://drive.google.com">
+  <link rel="preconnect" href="https://lh3.googleusercontent.com">
+  <link rel="preconnect" href="https://script.google.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            serif: ['"Noto Serif TC"', 'serif'],
+          },
+          colors: {
+            hanyang: {
+              navy: '#091526',
+              deepblue: '#0F2342',
+              royalblue: '#17345E',
+              gold: '#D4AF37',
+              goldlight: '#F3D778',
+              golddark: '#AA821C',
+              ivory: '#FAF8F3'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* 使用 overflow-x: clip 避免破壞 position: sticky 永遠置頂效果 */
+    html, body { max-width: 100%; overflow-x: clip; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+      background-color: #FAF8F3;
+      color: #091526;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F5DC84 0%, #D4AF37 50%, #B5891B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-gradient-bg {
+      background: linear-gradient(135deg, #E5C158 0%, #D4AF37 55%, #B88B1E 100%);
+    }
+    .product-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 8px 28px -8px rgba(9, 21, 38, 0.08);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      border-color: #D4AF37;
+      box-shadow: 0 20px 40px -12px rgba(212, 175, 55, 0.28);
+    }
+    @keyframes slideInRight {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }
+    .animate-slide-in { animation: slideInRight 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up { animation: fadeUp 0.24s ease-out forwards; }
+    @keyframes cartBounce {
+      0% { transform: scale(1); }
+      30% { transform: scale(1.24) rotate(-5deg); }
+      55% { transform: scale(0.92) rotate(3deg); }
+      80% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+    .animate-cart-bounce { animation: cartBounce 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
+  </style>
+</head>
+<body class="antialiased selection:bg-hanyang-gold selection:text-hanyang-navy">
+
+  <!-- ===================================================================== -->
+  <!-- 永遠置頂的整個頂部區域（聯絡資訊 + Logo + 中英文公司名 + 搜尋 + 購物車） -->
+  <!-- ===================================================================== -->
+  <div id="stickyTopWrapper" class="sticky top-0 z-40 w-full shadow-2xl shadow-slate-950/35">
+    <!-- Top Contact Bar -->
+    <div class="bg-[#060E1A] text-slate-200 text-xs py-1.5 px-3 sm:px-6 border-b border-hanyang-gold/25">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 truncate">
+          <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-black gold-gradient-bg text-hanyang-navy tracking-wider shrink-0">瀚洋海味</span>
+          <a href="mailto:oceanlaw888@gmail.com" class="hover:text-hanyang-goldlight transition truncate">
+            電郵：oceanlaw888@gmail.com
+          </a>
+        </div>
+        <a href="https://wa.me/85268044911" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-hanyang-goldlight hover:text-white font-bold shrink-0">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>WhatsApp 查詢訂購：6804 4911</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-hanyang-navy/95 backdrop-blur-md border-b border-hanyang-gold/35 text-white">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3 flex flex-wrap md:flex-nowrap items-center justify-between gap-2 sm:gap-4">
+        <!-- Brand Logo & Chinese + English Name -->
+        <a href="#" onclick="resetFilters(); return false;" class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-hanyang-gold bg-hanyang-deepblue p-0.5 shadow-lg shadow-amber-950/40 shrink-0 overflow-hidden flex items-center justify-center">
+            <img
+              id="brandLogoImg"
+              src=""
+              alt="瀚洋海味有限公司 Ocean Flavor Co., Limited Logo"
+              class="w-full h-full object-cover rounded-full hidden"
+              onerror="handleSmartImgError(this)"
+            />
+            <div class="fallback-graphic w-full h-full rounded-full bg-gradient-to-br from-hanyang-royalblue to-hanyang-navy flex flex-col items-center justify-center text-hanyang-gold leading-none px-1 text-center">
+              <span class="font-serif text-sm sm:text-base font-black tracking-widest">瀚洋</span>
+              <span class="text-[7px] sm:text-[8px] tracking-widest text-hanyang-goldlight mt-0.5">海味</span>
+            </div>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="font-serif text-base sm:text-xl font-black tracking-wider gold-gradient-text truncate">瀚洋海味有限公司</span>
+            </div>
+            <div class="text-[11px] sm:text-xs font-bold tracking-wide text-hanyang-goldlight/95 truncate">
+              Ocean Flavor Co., Limited
+            </div>
+            <div id="syncStatusBadge" class="flex items-center gap-1.5 text-[10px] sm:text-[11px] text-slate-300 font-medium leading-tight mt-0.5 truncate">
+              <span class="w-2 h-2 rounded-full bg-hanyang-gold shrink-0"></span>
+              <span class="truncate">珍饈海味 · 滋補禮盒 · 精選佳釀</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Search Bar -->
+        <div class="hidden md:flex flex-1 max-w-md mx-3">
+          <div class="relative w-full">
+            <input
+              type="text"
+              id="desktopSearchInput"
+              oninput="handleSearch(this.value)"
+              placeholder="搜尋商品名稱、分類或編號 (例: 花膠、鮑魚、HY-001)..."
+              class="w-full bg-hanyang-deepblue/90 border border-hanyang-gold/35 text-white placeholder-slate-400 text-sm rounded-xl pl-10 pr-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-hanyang-gold focus:border-transparent transition"
+            />
+            <svg class="w-4 h-4 text-hanyang-gold absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Right Action Buttons -->
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <a
+            href="https://wa.me/85268044911"
+            target="_blank"
+            rel="noopener"
+            class="hidden sm:inline-flex items-center gap-1.5 text-xs font-extrabold text-emerald-300 hover:text-white bg-emerald-950/80 hover:bg-emerald-800 px-3 py-2.5 rounded-xl border border-emerald-600/50 transition"
+          >
+            <span>WhatsApp 68044911</span>
+          </a>
+
+          <button
+            onclick="syncCatalogSilently(true)"
+            title="同步 Google Drive 最新圖片與試算表庫存"
+            class="inline-flex items-center gap-1.5 text-xs font-bold text-hanyang-goldlight hover:text-white bg-hanyang-deepblue hover:bg-hanyang-royalblue px-2.5 sm:px-3 py-2.5 rounded-xl border border-hanyang-gold/35 transition active:scale-95"
+          >
+            <svg id="syncBtnIcon" class="w-4 h-4 shrink-0 text-hanyang-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+            </svg>
+            <span class="hidden sm:inline">同步目錄</span>
+          </button>
+
+          <button
+            id="headerCartBtn"
+            onclick="toggleCartDrawer(true)"
+            class="relative inline-flex items-center gap-1.5 sm:gap-2 gold-gradient-bg hover:brightness-105 text-hanyang-navy font-black text-xs sm:text-sm px-3 sm:px-4 py-2.5 rounded-xl shadow-lg shadow-amber-950/30 transition active:scale-95"
+          >
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+            </svg>
+            <span>購物車</span>
+            <span id="cartBadge" class="bg-hanyang-navy text-hanyang-goldlight text-[11px] sm:text-xs font-black px-1.5 sm:px-2 py-0.5 rounded-full min-w-[20px] sm:min-w-[22px] text-center">0</span>
+          </button>
+        </div>
+
+        <!-- Mobile Sticky Search Bar -->
+        <div class="w-full md:hidden pt-1">
+          <div class="relative w-full">
+            <input
+              type="text"
+              id="mobileSearchInput"
+              oninput="handleSearch(this.value)"
+              placeholder="搜尋商品名稱、分類或編號..."
+              class="w-full bg-hanyang-deepblue/95 border border-hanyang-gold/35 text-white placeholder-slate-400 text-xs rounded-xl pl-9 pr-4 py-2 focus:outline-none focus:ring-2 focus:ring-hanyang-gold"
+            />
+            <svg class="w-4 h-4 text-hanyang-gold absolute left-3 top-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- Brand Hero Section (Deep Blue & Gold) -->
+  <section class="relative bg-gradient-to-br from-hanyang-navy via-hanyang-deepblue to-[#060E1A] text-white overflow-hidden border-b-2 border-hanyang-gold/40">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute -top-24 -right-16 w-[440px] h-[440px] bg-hanyang-gold/15 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-24 -left-16 w-[380px] h-[380px] bg-blue-500/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-7 sm:py-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7 space-y-3.5">
+          <div class="inline-flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full text-[11px] font-extrabold bg-hanyang-gold/20 text-hanyang-goldlight border border-hanyang-gold/40">
+              瀚洋海味有限公司 · Ocean Flavor Co., Limited
+            </span>
+            <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-blue-900/60 text-sky-200 border border-sky-400/30">
+              送禮自奉 · 信心之選
+            </span>
+          </div>
+          <h1 class="font-serif text-2xl sm:text-4xl font-black tracking-wide leading-tight gold-gradient-text">
+            嚴選環球珍饈海味及佳釀禮盒
+          </h1>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-2xl">
+            精選頂級花膠、元貝、吉品鮑魚、名貴滋補禮盒及各國佳釀。所有貨品明碼實價（HKD 港幣結算），支援網上落單及 WhatsApp 專人跟進。
+          </p>
+          <div class="pt-1 flex flex-wrap items-center gap-3 text-xs sm:text-sm">
+            <a href="https://wa.me/85268044911" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold shadow-lg shadow-emerald-950/40 transition">
+              <span>WhatsApp 即時查詢：6804 4911</span>
+            </a>
+            <a href="mailto:oceanlaw888@gmail.com" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-hanyang-royalblue/80 hover:bg-hanyang-royalblue text-hanyang-goldlight border border-hanyang-gold/40 font-bold transition">
+              <span>電郵：oceanlaw888@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Accepted Payment Methods & Contact Showcase -->
+        <div class="lg:col-span-5 bg-hanyang-navy/85 backdrop-blur-md border border-hanyang-gold/35 rounded-2xl p-4 sm:p-5 shadow-2xl">
+          <div class="flex items-center justify-between border-b border-hanyang-gold/20 pb-2.5 mb-3">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-hanyang-gold">多種便捷付款方式</span>
+            <span class="text-[11px] text-slate-300">PayMe / FPS / 銀行轉帳 / 現金</span>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-center">
+            <div class="bg-hanyang-deepblue border border-hanyang-gold/30 rounded-xl p-2.5 flex flex-col items-center justify-center">
+              <span class="text-xs font-black text-rose-400">PayMe</span>
+              <span class="text-[10px] text-slate-400 mt-0.5">即時過數</span>
+            </div>
+            <div class="bg-hanyang-deepblue border border-hanyang-gold/30 rounded-xl p-2.5 flex flex-col items-center justify-center">
+              <span class="text-xs font-black text-amber-400">FPS 轉數快</span>
+              <span class="text-[10px] text-slate-400 mt-0.5">快速確認</span>
+            </div>
+            <div class="bg-hanyang-deepblue border border-hanyang-gold/30 rounded-xl p-2.5 flex flex-col items-center justify-center">
+              <span class="text-xs font-black text-sky-400">AlipayHK</span>
+              <span class="text-[10px] text-slate-400 mt-0.5">支付寶</span>
+            </div>
+            <div class="bg-hanyang-deepblue border border-hanyang-gold/30 rounded-xl p-2.5 flex flex-col items-center justify-center">
+              <span class="text-xs font-black text-hanyang-goldlight">銀行轉帳</span>
+              <span class="text-[10px] text-slate-400 mt-0.5">公司戶口</span>
+            </div>
+          </div>
+          <div class="mt-3.5 pt-2.5 border-t border-hanyang-gold/20 flex flex-wrap items-center justify-between gap-1 text-[11px] text-slate-300">
+            <span>專人熱線：<strong class="text-hanyang-goldlight">6804 4911</strong></span>
+            <span>企業採購 / 批發歡迎聯絡洽談</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Category & Filter Bar -->
+  <section id="stickyFilterBar" style="top: 108px;" class="sticky z-30 bg-white/95 backdrop-blur-md border-b border-hanyang-gold/25 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 space-y-2.5">
+      <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5"></div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 w-full md:w-auto">
+          <select id="sortFilter" onchange="applyFilters()" class="w-full sm:w-auto bg-slate-100 border border-slate-200 text-hanyang-navy text-xs sm:text-sm font-semibold rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-hanyang-gold">
+            <option value="default">排序：預設目錄順序</option>
+            <option value="asc">價錢：由低至高 ($ → $$$)</option>
+            <option value="desc">價錢：由高至低 ($$$ → $)</option>
+          </select>
+
+          <label class="w-full sm:w-auto inline-flex items-center justify-center sm:justify-start gap-2 cursor-pointer bg-slate-100 border border-slate-200 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold text-hanyang-navy hover:bg-slate-200/70 transition select-none">
+            <input type="checkbox" id="inStockOnlyToggle" onchange="applyFilters()" class="accent-hanyang-gold w-4 h-4 rounded">
+            <span>只顯示現貨</span>
+          </label>
+
+          <button onclick="resetFilters()" class="col-span-2 sm:col-span-1 w-full sm:w-auto text-xs sm:text-sm font-semibold text-slate-700 hover:text-hanyang-navy bg-slate-100 sm:bg-transparent px-3 py-2 rounded-xl hover:bg-slate-200/70 transition">
+            重設篩選
+          </button>
+        </div>
+
+        <div class="text-xs sm:text-sm text-slate-500 font-medium ml-auto">
+          共顯示 <span id="resultCount" class="font-black text-hanyang-navy">15</span> 款精選商品
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog Grid -->
+  <main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8">
+    <div id="cardGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+
+    <div id="emptyState" class="hidden text-center py-16 bg-white rounded-2xl border border-hanyang-gold/30">
+      <h3 class="text-lg font-bold text-hanyang-navy mb-1">找不到符合條件的商品</h3>
+      <p class="text-sm text-slate-500 mb-4">請嘗試其他關鍵字或重設篩選條件。</p>
+      <button onclick="resetFilters()" class="gold-gradient-bg text-hanyang-navy text-sm font-extrabold px-5 py-2.5 rounded-xl transition shadow">
+        顯示全部商品
+      </button>
+    </div>
+  </main>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a
+    href="https://wa.me/85268044911?text=%E4%BD%A0%E5%A5%BD%EF%BC%81%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E7%80%9A%E6%B4%8B%E6%B5%B7%E5%91%B3%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%20(Ocean%20Flavor%20Co.%2C%20Limited)%20%E7%9A%84%E8%B2%A8%E5%93%81%E8%A9%B3%E6%83%85%E3%80%82"
+    target="_blank"
+    rel="noopener"
+    title="WhatsApp 聯絡瀚洋海味 (68044911)"
+    class="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs sm:text-sm px-4 py-3 rounded-full shadow-2xl shadow-emerald-950/40 border-2 border-white/80 transition transform hover:scale-105 active:scale-95"
+  >
+    <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.182-1.359a9.927 9.927 0 004.849 1.262h.004c5.515 0 9.969-4.454 9.969-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0012.031 2zm5.805 14.234c-.245.691-1.428 1.321-1.976 1.404-.503.076-1.139.108-1.838-.114-.424-.135-.968-.315-1.665-.616-2.931-1.266-4.846-4.219-4.992-4.414-.146-.195-1.192-1.586-1.192-3.025 0-1.439.754-2.146 1.022-2.439.268-.293.585-.366.78-.366.195 0 .39.002.561.01.18.009.421-.068.659.503.244.585.829 2.024.902 2.171.073.146.122.317.024.512-.098.195-.146.317-.293.488-.146.171-.307.381-.439.512-.146.146-.299.305-.128.598.171.293.758 1.251 1.628 2.027 1.119.998 2.062 1.307 2.355 1.454.293.146.463.122.634-.073.171-.195.732-.854.927-1.146.195-.293.39-.244.659-.146.268.098 1.707.805 2 .951.293.146.488.22.561.341.073.122.073.707-.172 1.398z"/>
+    </svg>
+    <span>WhatsApp 6804 4911</span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-hanyang-navy text-slate-300 border-t-2 border-hanyang-gold/40 mt-16 pb-16 sm:pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 text-xs">
+      <div class="space-y-2">
+        <div class="font-serif font-black text-lg tracking-wider gold-gradient-text">瀚洋海味有限公司</div>
+        <div class="text-xs font-extrabold tracking-wide text-hanyang-goldlight">Ocean Flavor Co., Limited</div>
+        <p class="text-slate-400 pt-1">專營優質海味乾貨、鮑參翅肚、節慶滋補禮盒及各國精選佳釀。</p>
+        <p class="text-slate-400">所有商品均以港幣 (HKD) 結算。</p>
+      </div>
+      <div class="space-y-2.5">
+        <div class="font-extrabold text-hanyang-gold text-sm">聯絡我們 · Contact Us</div>
+        <p class="text-slate-300">
+          聯絡電話 / WhatsApp：
+          <a href="https://wa.me/85268044911" target="_blank" rel="noopener" class="text-emerald-400 font-bold underline hover:text-emerald-300">
+            6804 4911（點擊開啟 WhatsApp）
+          </a>
+        </p>
+        <p class="text-slate-300">
+          電子郵箱：
+          <a href="mailto:oceanlaw888@gmail.com" class="text-hanyang-goldlight font-bold underline hover:text-white">
+            oceanlaw888@gmail.com
+          </a>
+        </p>
+      </div>
+      <div class="space-y-2.5">
+        <div class="font-extrabold text-hanyang-gold text-sm">訂購及付款資訊</div>
+        <p class="text-slate-300">支援 PayMe / FPS 轉數快 / AlipayHK / 銀行轉帳</p>
+        <p class="text-slate-400">歡迎公司團體大量訂購節慶禮盒，請隨時透過 WhatsApp 或電郵查詢報價。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div id="cardModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-slate-950/75 backdrop-blur-sm overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl border border-hanyang-gold/40 my-auto animate-fade-up">
+      <div class="bg-hanyang-navy text-white px-6 py-4 flex items-center justify-between border-b border-hanyang-gold/30">
+        <div class="flex items-center gap-2">
+          <span id="modalCategoryHeaderBadge" class="text-[11px] font-black px-2.5 py-0.5 rounded gold-gradient-bg text-hanyang-navy tracking-wider">海味</span>
+          <span id="modalIdHeaderBadge" class="text-xs font-mono font-bold text-hanyang-goldlight">HY-001</span>
+        </div>
+        <button onclick="closeCardModal()" class="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-hanyang-deepblue transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row items-center gap-5 bg-hanyang-ivory p-4 rounded-2xl border border-hanyang-gold/30">
+          <div class="relative group shrink-0">
+            <div id="modalVisualPreview" onclick="openImageLightbox()" title="點擊放大檢視高清細節" class="w-52 sm:w-56 aspect-[4/3] flex items-center justify-center cursor-zoom-in transition-transform duration-200 group-hover:scale-[1.03]"></div>
+            <button type="button" onclick="openImageLightbox()" class="mt-2 w-full inline-flex items-center justify-center gap-1.5 text-[11px] font-extrabold text-hanyang-navy bg-hanyang-gold/25 hover:bg-hanyang-gold/40 py-1.5 px-2.5 rounded-xl transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"></path></svg>
+              <span>點擊放大檢視實物</span>
+            </button>
+          </div>
+
+          <div class="text-center sm:text-left flex-1 min-w-0 space-y-2">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5">
+              <span id="modalCategoryText" class="inline-block text-[11px] font-extrabold tracking-wider px-2.5 py-0.5 rounded-lg bg-hanyang-navy text-hanyang-goldlight">海味</span>
+              <span id="modalIdText" class="inline-block text-[11px] font-mono font-bold px-2 py-0.5 rounded-lg bg-slate-200 text-slate-700">HY-001</span>
+            </div>
+            <h3 id="modalProdTitle" class="text-xl sm:text-2xl font-serif font-black text-hanyang-navy leading-snug">商品名稱</h3>
+            <p id="modalSpecText" class="text-xs font-bold text-slate-600"></p>
+
+            <div class="pt-1 pb-0.5">
+              <div class="flex items-baseline justify-center sm:justify-start gap-1.5 mt-0.5">
+                <span class="text-xs font-bold text-slate-500">售價</span>
+                <span id="modalSalePrice" class="text-2xl sm:text-3xl font-black text-hanyang-golddark whitespace-nowrap">$0</span>
+                <span class="text-xs font-bold text-slate-400">HKD</span>
+              </div>
+            </div>
+
+            <div id="modalStockBadge" class="pt-0.5"></div>
+          </div>
+        </div>
+
+        <div class="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-3.5 text-xs text-slate-700 space-y-1">
+          <div class="font-extrabold text-hanyang-navy">送貨及查詢服務：</div>
+          <p>如需查詢貨品詳情、送貨安排或禮盒大批訂購，歡迎隨時 WhatsApp <strong>6804 4911</strong> 或電郵至 <strong>oceanlaw888@gmail.com</strong>。</p>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="bg-slate-50 border-t border-slate-200 px-5 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2.5">
+        <button onclick="closeCardModal()" class="w-full sm:w-auto px-4 py-3 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-200/70 transition shrink-0">
+          返回目錄
+        </button>
+        <div class="flex flex-col sm:flex-row items-center gap-2 w-full sm:w-auto justify-end">
+          <a
+            id="modalWhatsappAskBtn"
+            href="https://wa.me/85268044911"
+            target="_blank"
+            rel="noopener"
+            class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs sm:text-sm px-4 py-3 rounded-xl shadow-md shadow-emerald-900/15 transition active:scale-95 inline-flex items-center justify-center gap-1.5 whitespace-nowrap"
+          >
+            <span>WhatsApp 查詢此貨品</span>
+          </a>
+          <button id="modalAddBtn" onclick="confirmAddCardToCart()" class="w-full sm:w-auto gold-gradient-bg hover:brightness-105 text-hanyang-navy font-black text-xs sm:text-sm px-5 py-3 rounded-xl shadow-lg shadow-amber-900/20 transition active:scale-95 flex items-center justify-center gap-2 whitespace-nowrap">
+            <span>加入購物車</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen High-Res Lightbox -->
+  <div id="imageLightbox" class="fixed inset-0 z-[60] hidden flex-col bg-slate-950/95 backdrop-blur-md select-none">
+    <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 bg-hanyang-navy/95 border-b border-hanyang-gold/30 text-white shrink-0 z-10">
+      <div class="min-w-0 pr-3">
+        <div class="flex items-center gap-2">
+          <span id="lightboxCatBadge" class="text-[10px] font-black px-2 py-0.5 rounded gold-gradient-bg text-hanyang-navy">海味</span>
+          <span id="lightboxIdBadge" class="text-sm font-bold text-hanyang-goldlight truncate">商品名稱</span>
+          <span id="lightboxZoomLevel" class="text-xs font-mono font-bold text-emerald-300 bg-emerald-950/80 border border-emerald-700/60 px-2 py-0.5 rounded">100%</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <button type="button" onclick="adjustLightboxZoom(-0.5)" title="縮小 (-)" class="p-2 rounded-xl bg-hanyang-deepblue hover:bg-hanyang-royalblue text-slate-100 border border-hanyang-gold/30 transition">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM7 10h6"></path></svg>
+        </button>
+        <button type="button" onclick="resetLightboxZoom()" title="1:1" class="px-2.5 py-2 rounded-xl bg-hanyang-deepblue hover:bg-hanyang-royalblue text-xs font-extrabold text-hanyang-goldlight border border-hanyang-gold/30 transition">1:1</button>
+        <button type="button" onclick="adjustLightboxZoom(0.5)" title="放大 (+)" class="p-2 rounded-xl bg-hanyang-deepblue hover:bg-hanyang-royalblue text-slate-100 border border-hanyang-gold/30 transition">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"></path></svg>
+        </button>
+        <div class="w-px h-6 bg-slate-700 mx-0.5"></div>
+        <button type="button" onclick="closeImageLightbox()" title="關閉 (ESC)" class="p-2 rounded-xl bg-rose-600/90 hover:bg-rose-500 text-white transition">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="lightboxViewport" class="flex-1 relative overflow-hidden flex items-center justify-center cursor-grab active:cursor-grabbing touch-none">
+      <div id="lightboxTransformWrap" class="transition-transform duration-150 ease-out origin-center flex items-center justify-center">
+        <img id="lightboxImg" src="" alt="High-Res Product" class="max-h-[78vh] max-w-[90vw] object-contain rounded-2xl shadow-2xl pointer-events-none" />
+        <div id="lightboxFallbackVisual" class="hidden pointer-events-none"></div>
+      </div>
+    </div>
+
+    <div class="px-4 py-2.5 bg-hanyang-navy/95 border-t border-hanyang-gold/25 text-center text-[11px] sm:text-xs text-slate-400 shrink-0">
+      滾動滑鼠滾輪或點擊「+ / -」按鈕可放大至 400% 檢視細節；放大後可按住拖曳移動。
+    </div>
+  </div>
+
+  <!-- Slide-over Shopping Cart Drawer -->
+  <div id="cartDrawerOverlay" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm justify-end">
+    <div class="bg-white w-full max-w-lg h-full flex flex-col shadow-2xl animate-slide-in">
+      <div class="bg-hanyang-navy text-white px-6 py-4 flex items-center justify-between shrink-0 border-b border-hanyang-gold/30">
+        <div class="flex items-center gap-2.5">
+          <svg class="w-5 h-5 text-hanyang-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+          <div>
+            <h3 class="font-serif text-base sm:text-lg font-black text-hanyang-goldlight leading-tight">瀚洋海味 · 購物車</h3>
+            <p class="text-[10px] text-slate-300 font-semibold">Ocean Flavor Co., Limited</p>
+          </div>
+        </div>
+        <button onclick="toggleCartDrawer(false)" class="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-hanyang-deepblue transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-6">
+        <div id="orderReceiptCard" class="hidden bg-emerald-50 border-2 border-emerald-500 rounded-2xl p-5 space-y-3 shadow-sm animate-fade-up">
+          <div class="flex items-center gap-2 text-emerald-900 font-black text-base">
+            <svg class="w-6 h-6 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <span>訂單已建立！請透過 WhatsApp 傳送明細給我們確認</span>
+          </div>
+          <pre id="orderReceiptText" class="text-xs text-slate-800 bg-white p-3.5 rounded-xl border border-emerald-200 whitespace-pre-wrap font-mono leading-relaxed"></pre>
+          <div class="flex flex-wrap items-center justify-end gap-2">
+            <button onclick="copyOrderReceipt()" class="text-xs font-bold bg-hanyang-navy hover:bg-hanyang-deepblue text-white px-3.5 py-2 rounded-xl transition">
+              複製訂單明細
+            </button>
+            <a id="whatsappReceiptLink" href="https://wa.me/85268044911" target="_blank" rel="noopener" class="text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white px-3.5 py-2 rounded-xl transition">
+              WhatsApp 傳送訂單 (6804 4911)
+            </a>
+          </div>
+        </div>
+
+        <div id="cartItemsList" class="space-y-3"></div>
+
+        <div id="checkoutFormSection" class="hidden pt-4 border-t border-slate-200 space-y-4">
+          <h4 class="text-sm font-black text-hanyang-navy">顧客聯絡及送貨資料</h4>
+          <div class="space-y-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">聯絡人姓名 <span class="text-rose-500">*</span></label>
+              <input type="text" id="custName" placeholder="請輸入您的稱呼" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-hanyang-gold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">聯絡電話 (WhatsApp) <span class="text-rose-500">*</span></label>
+              <input type="tel" id="custPhone" placeholder="例如：6804 4911" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-hanyang-gold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">送貨地址 / 交收備註</label>
+              <textarea id="custNote" rows="2" placeholder="請填寫送貨地址、順豐站點或交收時間備註..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hanyang-gold"></textarea>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">選擇付款方式 <span class="text-rose-500">*</span></label>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" onclick="selectPayment('PayMe')" data-pay="PayMe" class="pay-opt py-2.5 px-3 rounded-xl border-2 border-hanyang-gold bg-amber-50/70 text-hanyang-navy font-extrabold text-xs">
+                  PayMe
+                </button>
+                <button type="button" onclick="selectPayment('FPS 轉數快')" data-pay="FPS 轉數快" class="pay-opt py-2.5 px-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs">
+                  FPS 轉數快
+                </button>
+                <button type="button" onclick="selectPayment('AlipayHK 支付寶')" data-pay="AlipayHK 支付寶" class="pay-opt py-2.5 px-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs">
+                  AlipayHK 支付寶
+                </button>
+                <button type="button" onclick="selectPayment('銀行轉帳')" data-pay="銀行轉帳" class="pay-opt py-2.5 px-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs">
+                  銀行轉帳
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Footer -->
+      <div id="cartDrawerFooter" class="hidden bg-hanyang-ivory border-t border-hanyang-gold/30 p-5 shrink-0 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-sm font-black text-hanyang-navy">訂單總金額 (HKD)</span>
+          <span id="cartTotalAmount" class="text-2xl font-black text-hanyang-golddark">$0</span>
+        </div>
+        <button id="submitOrderBtn" onclick="submitOrder()" class="w-full gold-gradient-bg hover:brightness-105 text-hanyang-navy font-black text-sm py-3.5 rounded-xl shadow-lg shadow-amber-900/20 transition active:scale-95">
+          確認送出訂單
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    // =========================================================================
+    // 1. CLOUD ENDPOINT, STORE CONTACT & INITIAL CATALOG
+    // =========================================================================
+    const HANYANG_CLOUD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwhpKUT5d8nuAnj59_4Hzze2iUCUdL0AF8jnS8_NH8ciT6Jt8JIEXaWjYng45LoPUW6Zg/exec';
+    const STORE_WHATSAPP_NUMBER = '85268044911';
+    const STORE_EMAIL = 'oceanlaw888@gmail.com';
+
+    const INITIAL_PRODUCTS = [
+      { id: 'HY-001', category: '酒', name: 'LangeTwins Old Vine Zinfandel', price: 380, spec: '支 750ml', stock: 10, imageUrl: '' },
+      { id: 'HY-002', category: '食用油', name: 'RGRZ 牛油果油', price: 168, spec: '支 500ml', stock: 10, imageUrl: '' },
+      { id: 'HY-003', category: '酒', name: 'Russell Family Cabernet Sauvignon', price: 520, spec: '支 750ml', stock: 10, imageUrl: '' },
+      { id: 'HY-004', category: '酒', name: "Umberto Fiore Moscato d'Asti", price: 680, spec: '支 750ml', stock: 10, imageUrl: '' },
+      { id: 'HY-005', category: '乾貨', name: '紅棗禮盒 (八角盒)', price: 268, spec: '盒', stock: 10, imageUrl: '' },
+      { id: 'HY-006', category: '酒', name: 'Shumi Alazani Valley', price: 238, spec: '支 750ml', stock: 10, imageUrl: '' },
+      { id: 'HY-007', category: '罐頭海味', name: '金鹿牌吉品鮑', price: 238, spec: '罐 425g', stock: 10, imageUrl: '' },
+      { id: 'HY-008', category: '禮盒', name: '名貴三拼 (蟲草花、花膠、元貝)', price: 688, spec: '盒', stock: 10, imageUrl: '' },
+      { id: 'HY-009', category: '海味', name: '乾瑤柱 (元貝)', price: 468, spec: '罐約半斤', stock: 10, imageUrl: '' },
+      { id: 'HY-010', category: '海味', name: '花膠片', price: 1280, spec: '斤', stock: 10, imageUrl: '' },
+      { id: 'HY-011', category: '禮盒', name: '四拼滋補禮盒', price: 2680, spec: '盒', stock: 10, imageUrl: '' },
+      { id: 'HY-012', category: '禮盒', name: '萬事大吉雙拼 (花膠、元貝)', price: 1880, spec: '盒', stock: 10, imageUrl: '' },
+      { id: 'HY-013', category: '藥材', name: '蟲草花禮盒（小）', price: 268, spec: '盒', stock: 10, imageUrl: '' },
+      { id: 'HY-014', category: '藥材', name: '蟲草花禮盒（大）', price: 398, spec: '盒', stock: 10, imageUrl: '' },
+      { id: 'HY-015', category: '酒', name: 'Glenfiddich 12 年單一麥芽威士忌', price: 520, spec: '支 700ml', stock: 10, imageUrl: '' }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE & GOOGLE DRIVE IMAGE LOADER
+    // =========================================================================
+    let products = JSON.parse(JSON.stringify(INITIAL_PRODUCTS));
+    let currentCategoryTab = 'all';
+    let searchQuery = '';
+    let activeProduct = null;
+    let cart = [];
+    let selectedPayment = 'PayMe';
+
+    const imageBase64Cache = new Map();
+    const imageFetchQueue = [];
+    const queuedFileIds = new Set();
+    let activeWorkers = 0;
+
+    function extractDriveId(url) {
+      if (!url) return '';
+      const trimmed = String(url).trim();
+      const m = trimmed.match(/\/file\/d\/([a-zA-Z0-9_-]+)/) || trimmed.match(/[?&]id=([a-zA-Z0-9_-]+)/) || trimmed.match(/lh3\.googleusercontent\.com\/d\/([a-zA-Z0-9_-]+)/);
+      return (m && m[1]) ? m[1] : '';
+    }
+
+    function getShareableHighResUrl(url) {
+      if (!url) return '';
+      const fileId = extractDriveId(url);
+      if (fileId) return `https://drive.google.com/thumbnail?id=${fileId}&sz=w1600`;
+      return String(url).trim();
+    }
+
+    function buildWhatsAppInquiryUrl(item) {
+      const specText = item.spec ? `（${item.spec}）` : '';
+      const priceText = item.price > 0 ? `，標價 HK$${item.price.toLocaleString()}` : '';
+      const hdPhotoUrl = getShareableHighResUrl(item.imageUrl);
+      const baseMsg = `你好！我想查詢瀚洋海味 (Ocean Flavor Co., Limited)【${item.id}】${item.name}${specText}${priceText}的詳情及訂購安排。`;
+      const fullMsg = hdPhotoUrl ? `${baseMsg}\n貨品圖片：${hdPhotoUrl}` : baseMsg;
+      return `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${encodeURIComponent(fullMsg)}`;
+    }
+
+    function enqueueDriveImageProxy(fileId) {
+      if (!fileId || !HANYANG_CLOUD_ENDPOINT || imageBase64Cache.has(fileId) || queuedFileIds.has(fileId)) return;
+      queuedFileIds.add(fileId);
+      imageFetchQueue.push(fileId);
+      processImageProxyQueue();
+    }
+
+    async function processImageProxyQueue() {
+      if (activeWorkers >= 4 || imageFetchQueue.length === 0 || !HANYANG_CLOUD_ENDPOINT) return;
+      const fileId = imageFetchQueue.shift();
+      activeWorkers++;
+      try {
+        const hit = sessionStorage.getItem(`hy_img_${fileId}`);
+        if (hit && hit.startsWith('data:image/')) {
+          imageBase64Cache.set(fileId, hit);
+          applyCachedImgToDom(fileId, hit);
+        } else {
+          const res = await fetch(`${HANYANG_CLOUD_ENDPOINT}?action=img&id=${encodeURIComponent(fileId)}`);
+          const json = await res.json();
+          if (json && json.status === 'ok' && json.dataUrl) {
+            imageBase64Cache.set(fileId, json.dataUrl);
+            try { sessionStorage.setItem(`hy_img_${fileId}`, json.dataUrl); } catch (e) {}
+            applyCachedImgToDom(fileId, json.dataUrl);
+          }
+        }
+      } catch (err) {
+        console.warn('Image proxy error:', err);
+      } finally {
+        queuedFileIds.delete(fileId);
+        activeWorkers--;
+        processImageProxyQueue();
+      }
+    }
+
+    function applyCachedImgToDom(fileId, dataUrl) {
+      document.querySelectorAll(`img[data-gdrive-id="${fileId}"]`).forEach(img => {
+        img.src = dataUrl;
+        img.style.display = 'block';
+        img.classList.remove('hidden');
+        const fb = img.parentElement ? img.parentElement.querySelector('.fallback-graphic') : null;
+        if (fb) fb.style.display = 'none';
+      });
+    }
+
+    function handleSmartImgError(img) {
+      const fileId = img.getAttribute('data-gdrive-id');
+      const stage = Number(img.getAttribute('data-retry-stage') || '0');
+      if (fileId) {
+        if (imageBase64Cache.has(fileId)) {
+          img.src = imageBase64Cache.get(fileId);
+          return;
+        }
+        enqueueDriveImageProxy(fileId);
+        if (stage === 0) {
+          img.setAttribute('data-retry-stage', '1');
+          img.src = `https://drive.google.com/uc?export=view&id=${fileId}`;
+          return;
+        }
+        if (stage === 1) {
+          img.setAttribute('data-retry-stage', '2');
+          img.src = `https://lh3.googleusercontent.com/d/${fileId}=w800`;
+          return;
+        }
+      }
+      img.style.display = 'none';
+      const fb = img.parentElement ? img.parentElement.querySelector('.fallback-graphic') : null;
+      if (fb) {
+        fb.style.display = 'flex';
+        fb.classList.remove('hidden');
+      }
+    }
+
+    // 自動計算置頂導航列高度，讓下方的分類篩選列緊貼其下
+    function syncStickyOffset() {
+      const topWrapper = document.getElementById('stickyTopWrapper');
+      const filterBar = document.getElementById('stickyFilterBar');
+      if (topWrapper && filterBar) {
+        filterBar.style.top = `${topWrapper.offsetHeight}px`;
+      }
+    }
+
+    // =========================================================================
+    // 3. VISUAL RENDERER (DEEP BLUE & GOLD FALLBACK GRAPHICS)
+    // =========================================================================
+    function getCategoryEmoji(cat) {
+      const map = {
+        '海味': '🐚',
+        '罐頭海味': '🥫',
+        '禮盒': '🎁',
+        '酒': '🍷',
+        '食用油': '🫒',
+        '乾貨': '🌰',
+        '藥材': '🌿'
+      };
+      return map[cat] || '✨';
+    }
+
+    function getFastThumbImage(url) {
+      if (!url) return '';
+      const fileId = extractDriveId(url);
+      if (fileId) {
+        if (imageBase64Cache.has(fileId)) return imageBase64Cache.get(fileId);
+        if (window.location.protocol === 'file:') enqueueDriveImageProxy(fileId);
+        return `https://drive.google.com/thumbnail?id=${fileId}&sz=w400`;
+      }
+      return String(url).trim();
+    }
+
+    function getHighResDriveImage(url) {
+      if (!url) return '';
+      const fileId = extractDriveId(url);
+      if (fileId) {
+        if (imageBase64Cache.has(fileId)) return imageBase64Cache.get(fileId);
+        enqueueDriveImageProxy(fileId);
+        return `https://drive.google.com/thumbnail?id=${fileId}&sz=w1600`;
+      }
+      return String(url).trim();
+    }
+
+    function renderProductVisual(item, isLarge = false, index = 0) {
+      const fileId = extractDriveId(item.imageUrl);
+      const fastThumb = getFastThumbImage(item.imageUrl);
+      const sizeClasses = isLarge ? 'w-52 sm:w-56 aspect-[4/3]' : 'w-full aspect-[4/3]';
+      const loadAttr = isLarge || index < 8 ? 'fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
+      const emoji = getCategoryEmoji(item.category);
+
+      if (fastThumb) {
+        const hdUpgradeAttr = isLarge && fileId
+          ? `data-hd-src="https://drive.google.com/thumbnail?id=${fileId}&sz=w1600"`
+          : '';
+
+        return `
+          <div class="relative ${sizeClasses} rounded-2xl bg-white border border-hanyang-gold/25 p-1.5 shadow-sm flex items-center justify-center overflow-hidden">
+            <img
+              src="${fastThumb}"
+              ${fileId ? `data-gdrive-id="${fileId}"` : ''}
+              ${hdUpgradeAttr}
+              ${loadAttr}
+              alt="${item.name}"
+              class="w-full h-full object-cover rounded-xl transition-opacity duration-200"
+              onerror="handleSmartImgError(this)"
+            />
+            <div style="display:none;" class="fallback-graphic w-full h-full rounded-xl bg-gradient-to-br from-hanyang-deepblue via-hanyang-navy to-slate-950 flex-col items-center justify-center text-white p-3 text-center">
+              <div class="text-3xl">${emoji}</div>
+              <div class="text-xs font-serif font-black mt-2 text-hanyang-goldlight line-clamp-2">${item.name}</div>
+              <div class="text-[10px] opacity-80 mt-0.5">${item.spec || item.category}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="relative ${sizeClasses} rounded-2xl bg-gradient-to-br from-hanyang-royalblue via-hanyang-deepblue to-hanyang-navy border border-hanyang-gold/30 p-4 flex flex-col justify-between text-white overflow-hidden shadow-inner select-none">
+          <div class="flex items-center justify-between text-[9px] font-extrabold tracking-widest uppercase text-hanyang-goldlight">
+            <span>Ocean Flavor</span>
+            <span>${item.category}</span>
+          </div>
+          <div class="my-auto text-center px-1">
+            <div class="w-14 h-14 mx-auto rounded-full bg-hanyang-gold/15 border border-hanyang-gold/40 flex items-center justify-center text-2xl shadow-lg">
+              ${emoji}
+            </div>
+            <div class="text-xs sm:text-sm font-serif font-black mt-2.5 tracking-wide text-hanyang-goldlight line-clamp-2">
+              ${item.name}
+            </div>
+          </div>
+          <div class="text-[10px] text-center font-medium text-slate-300 truncate">
+            ${item.spec || item.id}
+          </div>
+        </div>
+      `;
+    }
+
+    function upgradeModalImageToHD() {
+      const previewImg = document.querySelector('#modalVisualPreview img[data-hd-src]');
+      if (!previewImg) return;
+      const hdUrl = previewImg.getAttribute('data-hd-src');
+      if (!hdUrl || previewImg.src === hdUrl) return;
+
+      const preloader = new Image();
+      preloader.onload = () => {
+        if (document.body.contains(previewImg)) {
+          previewImg.src = hdUrl;
+        }
+      };
+      preloader.src = hdUrl;
+    }
+
+    // =========================================================================
+    // 4. CATEGORY FILTERING & CATALOG GRID RENDERING
+    // =========================================================================
+    function initFilters() {
+      const categories = [...new Set(products.map(p => p.category).filter(Boolean))];
+      const tabs = [
+        { id: 'all', label: `全部商品 (${products.length})` },
+        ...categories.map(cat => ({
+          id: cat,
+          label: `${getCategoryEmoji(cat)} ${cat} (${products.filter(p => p.category === cat).length})`
+        }))
+      ];
+
+      document.getElementById('categoryTabs').innerHTML = tabs.map(t => {
+        const active = currentCategoryTab === t.id;
+        return `
+          <button
+            onclick="selectCategoryTab('${t.id}')"
+            class="shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition ${
+              active
+                ? 'bg-hanyang-navy text-hanyang-goldlight border-hanyang-gold shadow-sm'
+                : 'bg-slate-100 text-hanyang-navy border-slate-200 hover:bg-amber-50/70'
+            }"
+          >
+            ${t.label}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategoryTab(tabId) {
+      currentCategoryTab = tabId;
+      initFilters();
+      applyFilters();
+    }
+
+    function handleSearch(val) {
+      searchQuery = (val || '').trim().toLowerCase();
+      const d = document.getElementById('desktopSearchInput');
+      const m = document.getElementById('mobileSearchInput');
+      if (d && d.value !== val) d.value = val;
+      if (m && m.value !== val) m.value = val;
+      applyFilters();
+    }
+
+    function resetFilters() {
+      currentCategoryTab = 'all';
+      searchQuery = '';
+      document.getElementById('desktopSearchInput').value = '';
+      document.getElementById('mobileSearchInput').value = '';
+      document.getElementById('sortFilter').value = 'default';
+      document.getElementById('inStockOnlyToggle').checked = false;
+      initFilters();
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const sortMode = document.getElementById('sortFilter').value;
+      const inStockOnly = document.getElementById('inStockOnlyToggle').checked;
+
+      let filtered = products.filter(p => {
+        if (currentCategoryTab !== 'all' && p.category !== currentCategoryTab) return false;
+        if (inStockOnly && (p.stock === null || p.stock <= 0)) return false;
+
+        if (searchQuery) {
+          const hay = `${p.id} ${p.category} ${p.name} ${p.spec}`.toLowerCase();
+          if (!hay.includes(searchQuery)) return false;
+        }
+        return true;
+      });
+
+      if (sortMode === 'asc') {
+        filtered = [...filtered].sort((a, b) => Number(a.price) - Number(b.price));
+      } else if (sortMode === 'desc') {
+        filtered = [...filtered].sort((a, b) => Number(b.price) - Number(a.price));
+      }
+
+      document.getElementById('resultCount').textContent = filtered.length;
+      renderGrid(filtered);
+    }
+
+    function renderGrid(list) {
+      const grid = document.getElementById('cardGrid');
+      const empty = document.getElementById('emptyState');
+
+      if (!list || list.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = list.map((p, idx) => {
+        const cartItem = cart.find(item => item.id === p.id);
+        const soldOut = p.stock <= 0;
+        const price = Number(p.price) || 0;
+        const waAskUrl = buildWhatsAppInquiryUrl(p);
+
+        return `
+          <div data-product-card="${p.id}" class="product-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-1.5 mb-3">
+                <span class="text-[10px] font-black px-2.5 py-0.5 rounded-md bg-hanyang-navy text-hanyang-goldlight tracking-wider shrink-0">
+                  ${p.category}
+                </span>
+                ${
+                  soldOut
+                    ? '<span class="text-[11px] font-extrabold text-slate-500 bg-slate-100 border border-slate-200 px-2 py-0.5 rounded-full">暫時售罄</span>'
+                    : `<span class="text-[11px] font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">現貨供應</span>`
+                }
+              </div>
+
+              <div data-card-visual="${p.id}" onclick="openCardModal('${p.id}')" class="cursor-pointer group-hover:scale-[1.02] mb-3.5 transition">
+                ${renderProductVisual(p, false, idx)}
+              </div>
+
+              <div class="flex items-center justify-between gap-2 text-[11px] text-slate-500 font-mono">
+                <span>${p.id}</span>
+                ${p.spec ? `<span class="font-sans font-bold text-hanyang-royalblue bg-amber-50 border border-hanyang-gold/30 px-2 py-0.5 rounded">${p.spec}</span>` : ''}
+              </div>
+
+              <h3 onclick="openCardModal('${p.id}')" class="cursor-pointer group-hover:text-hanyang-golddark text-base sm:text-lg font-serif font-black text-hanyang-navy transition mt-1.5 leading-snug line-clamp-2">
+                ${p.name}
+              </h3>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 space-y-2.5">
+              <div class="flex items-baseline justify-between">
+                <div class="flex items-baseline gap-1">
+                  <span class="text-xs font-bold text-slate-400">HK$</span>
+                  <span class="text-xl font-black text-hanyang-golddark whitespace-nowrap">${price > 0 ? price.toLocaleString() : '歡迎查詢'}</span>
+                </div>
+                ${p.spec ? `<span class="text-[11px] font-semibold text-slate-400">/ ${p.spec}</span>` : ''}
+              </div>
+
+              <div class="flex items-center gap-1.5">
+                <button
+                  onclick="openCardModal('${p.id}')"
+                  class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 active:scale-95 ${
+                    soldOut
+                      ? 'bg-slate-200 text-slate-500 cursor-not-allowed'
+                      : cartItem
+                        ? 'bg-emerald-700 text-white'
+                        : 'bg-hanyang-navy hover:bg-hanyang-deepblue text-hanyang-goldlight border border-hanyang-gold/40 shadow-md shadow-slate-950/10'
+                  }"
+                >
+                  <span>${soldOut ? '暫時售罄' : cartItem ? `已選購 (${cartItem.qty})` : '檢視詳情 / 選購'}</span>
+                </button>
+
+                ${
+                  !soldOut && price > 0
+                    ? `<button
+                        type="button"
+                        onclick="quickAddToCart('${p.id}')"
+                        title="直接加入購物車"
+                        class="shrink-0 p-2.5 rounded-xl gold-gradient-bg hover:brightness-105 text-hanyang-navy shadow transition active:scale-90"
+                      >
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                      </button>`
+                    : ''
+                }
+
+                <a
+                  href="${waAskUrl}"
+                  target="_blank"
+                  rel="noopener"
+                  title="WhatsApp 查詢 ${p.name}"
+                  class="shrink-0 p-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white border border-emerald-200 transition active:scale-90"
+                >
+                  <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.182-1.359a9.927 9.927 0 004.849 1.262h.004c5.515 0 9.969-4.454 9.969-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0012.031 2zm5.805 14.234c-.245.691-1.428 1.321-1.976 1.404-.503.076-1.139.108-1.838-.114-.424-.135-.968-.315-1.665-.616-2.931-1.266-4.846-4.219-4.992-4.414-.146-.195-1.192-1.586-1.192-3.025 0-1.439.754-2.146 1.022-2.439.268-.293.585-.366.78-.366.195 0 .39.002.561.01.18.009.421-.068.659.503.244.585.829 2.024.902 2.171.073.146.122.317.024.512-.098.195-.146.317-.293.488-.146.171-.307.381-.439.512-.146.146-.299.305-.128.598.171.293.758 1.251 1.628 2.027 1.119.998 2.062 1.307 2.355 1.454.293.146.463.122.634-.073.171-.195.732-.854.927-1.146.195-.293.39-.244.659-.146.268.098 1.707.805 2 .951.293.146.488.22.561.341.073.122.073.707-.172 1.398z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 5. MODAL & LIGHTBOX ZOOM
+    // =========================================================================
+    function openCardModal(prodId) {
+      const prod = products.find(p => p.id === prodId);
+      if (!prod) return;
+      activeProduct = prod;
+
+      const price = Number(prod.price) || 0;
+      document.getElementById('modalCategoryHeaderBadge').textContent = prod.category;
+      document.getElementById('modalIdHeaderBadge').textContent = prod.id;
+      document.getElementById('modalCategoryText').textContent = prod.category;
+      document.getElementById('modalIdText').textContent = prod.id;
+      document.getElementById('modalProdTitle').textContent = prod.name;
+      document.getElementById('modalSpecText').textContent = prod.spec ? `規格單位：${prod.spec}` : '';
+
+      document.getElementById('modalVisualPreview').innerHTML = renderProductVisual(prod, true);
+      upgradeModalImageToHD();
+
+      const salePriceEl = document.getElementById('modalSalePrice');
+      salePriceEl.textContent = price > 0 ? `$${price.toLocaleString()}` : '請 WhatsApp 查詢';
+
+      const waBtn = document.getElementById('modalWhatsappAskBtn');
+      if (waBtn) waBtn.href = buildWhatsAppInquiryUrl(prod);
+
+      const addBtn = document.getElementById('modalAddBtn');
+      const stockBadge = document.getElementById('modalStockBadge');
+
+      if (prod.stock <= 0 || price <= 0) {
+        stockBadge.innerHTML = prod.stock <= 0
+          ? `<span class="inline-block text-xs font-extrabold text-slate-600 bg-slate-200 px-2.5 py-1 rounded-lg">暫時售罄，歡迎 WhatsApp 查詢補貨</span>`
+          : `<span class="inline-block text-xs font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-lg">歡迎 WhatsApp 查詢最新報價</span>`;
+        addBtn.disabled = true;
+        addBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      } else {
+        stockBadge.innerHTML = `<span class="inline-block text-xs font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-lg">現貨供應（庫存 ${prod.stock} 件）</span>`;
+        addBtn.disabled = false;
+        addBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+
+      const modal = document.getElementById('cardModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCardModal() {
+      const modal = document.getElementById('cardModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeProduct = null;
+    }
+
+    // Lightbox Zoom & Pan
+    let lbScale = 1, lbTranslateX = 0, lbTranslateY = 0;
+    let lbIsDragging = false, lbDragStartX = 0, lbDragStartY = 0;
+    let lbInitialPinchDist = null, lbInitialPinchScale = 1;
+
+    function openImageLightbox() {
+      if (!activeProduct) return;
+      const lb = document.getElementById('imageLightbox');
+      const imgEl = document.getElementById('lightboxImg');
+      const fbEl = document.getElementById('lightboxFallbackVisual');
+
+      document.getElementById('lightboxCatBadge').textContent = activeProduct.category;
+      document.getElementById('lightboxIdBadge').textContent = `${activeProduct.name} ${activeProduct.spec ? '· ' + activeProduct.spec : ''}`;
+
+      const fileId = extractDriveId(activeProduct.imageUrl);
+      const highResSrc = getHighResDriveImage(activeProduct.imageUrl);
+
+      if (highResSrc) {
+        fbEl.classList.add('hidden');
+        fbEl.innerHTML = '';
+        imgEl.classList.remove('hidden');
+        imgEl.style.display = 'block';
+        imgEl.removeAttribute('data-retry-stage');
+        if (fileId) imgEl.setAttribute('data-gdrive-id', fileId);
+        else imgEl.removeAttribute('data-gdrive-id');
+
+        imgEl.onerror = function() {
+          const st = Number(this.getAttribute('data-retry-stage') || '0');
+          if (fileId) {
+            if (imageBase64Cache.has(fileId)) { this.src = imageBase64Cache.get(fileId); return; }
+            if (st === 0) { this.setAttribute('data-retry-stage', '1'); this.src = `https://lh3.googleusercontent.com/d/${fileId}=w1600`; return; }
+            if (st === 1) { this.setAttribute('data-retry-stage', '2'); this.src = `https://drive.google.com/uc?export=view&id=${fileId}`; return; }
+          }
+          this.classList.add('hidden');
+          fbEl.innerHTML = renderProductVisual(activeProduct, true);
+          fbEl.classList.remove('hidden');
+        };
+        imgEl.src = highResSrc;
+      } else {
+        imgEl.classList.add('hidden');
+        fbEl.innerHTML = renderProductVisual(activeProduct, true);
+        fbEl.classList.remove('hidden');
+      }
+
+      resetLightboxZoom(true);
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+    }
+
+    function closeImageLightbox() {
+      const lb = document.getElementById('imageLightbox');
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+    }
+
+    function applyLightboxTransform(smooth = false) {
+      const wrap = document.getElementById('lightboxTransformWrap');
+      const zoomBadge = document.getElementById('lightboxZoomLevel');
+      if (!wrap) return;
+      wrap.style.transition = smooth ? 'transform 0.18s ease-out' : 'none';
+      wrap.style.transform = `translate(${lbTranslateX}px, ${lbTranslateY}px) scale(${lbScale})`;
+      if (zoomBadge) zoomBadge.textContent = `${Math.round(lbScale * 100)}%`;
+    }
+
+    function adjustLightboxZoom(delta) {
+      lbScale = Math.min(4, Math.max(1, Number((lbScale + delta).toFixed(2))));
+      if (lbScale === 1) { lbTranslateX = 0; lbTranslateY = 0; }
+      applyLightboxTransform(true);
+    }
+
+    function resetLightboxZoom(instant = false) {
+      lbScale = 1; lbTranslateX = 0; lbTranslateY = 0;
+      applyLightboxTransform(!instant);
+    }
+
+    (function initLightboxGestures() {
+      window.addEventListener('DOMContentLoaded', () => {
+        const viewport = document.getElementById('lightboxViewport');
+        if (!viewport) return;
+
+        viewport.addEventListener('wheel', (e) => {
+          e.preventDefault();
+          adjustLightboxZoom(e.deltaY < 0 ? 0.35 : -0.35);
+        }, { passive: false });
+
+        viewport.addEventListener('dblclick', () => {
+          if (lbScale > 1) resetLightboxZoom();
+          else { lbScale = 2.5; applyLightboxTransform(true); }
+        });
+
+        viewport.addEventListener('mousedown', (e) => {
+          if (lbScale <= 1) return;
+          lbIsDragging = true;
+          lbDragStartX = e.clientX - lbTranslateX;
+          lbDragStartY = e.clientY - lbTranslateY;
+        });
+
+        window.addEventListener('mousemove', (e) => {
+          if (!lbIsDragging) return;
+          lbTranslateX = e.clientX - lbDragStartX;
+          lbTranslateY = e.clientY - lbDragStartY;
+          applyLightboxTransform(false);
+        });
+
+        window.addEventListener('mouseup', () => { lbIsDragging = false; });
+
+        viewport.addEventListener('touchstart', (e) => {
+          if (e.touches.length === 2) {
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            lbInitialPinchDist = Math.hypot(dx, dy);
+            lbInitialPinchScale = lbScale;
+          } else if (e.touches.length === 1 && lbScale > 1) {
+            lbIsDragging = true;
+            lbDragStartX = e.touches[0].clientX - lbTranslateX;
+            lbDragStartY = e.touches[0].clientY - lbTranslateY;
+          }
+        }, { passive: true });
+
+        viewport.addEventListener('touchmove', (e) => {
+          if (e.touches.length === 2 && lbInitialPinchDist) {
+            e.preventDefault();
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            const dist = Math.hypot(dx, dy);
+            lbScale = Math.min(4, Math.max(1, Number((lbInitialPinchScale * (dist / lbInitialPinchDist)).toFixed(2))));
+            if (lbScale === 1) { lbTranslateX = 0; lbTranslateY = 0; }
+            applyLightboxTransform(false);
+          } else if (e.touches.length === 1 && lbIsDragging && lbScale > 1) {
+            e.preventDefault();
+            lbTranslateX = e.touches[0].clientX - lbDragStartX;
+            lbTranslateY = e.touches[0].clientY - lbDragStartY;
+            applyLightboxTransform(false);
+          }
+        }, { passive: false });
+
+        viewport.addEventListener('touchend', () => { lbIsDragging = false; lbInitialPinchDist = null; });
+
+        window.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            const lb = document.getElementById('imageLightbox');
+            if (lb && !lb.classList.contains('hidden')) closeImageLightbox();
+            else closeCardModal();
+          }
+        });
+      });
+    })();
+
+    // =========================================================================
+    // 6. FLY-TO-CART ANIMATION & CART MANAGEMENT
+    // =========================================================================
+    function flyProductToCart(prodId, fallbackRect = null) {
+      const cartBtn = document.getElementById('headerCartBtn');
+      if (!cartBtn) return;
+
+      const cardVisualEl = document.querySelector(`[data-card-visual="${prodId}"]`);
+      let startRect = null;
+      if (cardVisualEl) {
+        const r = cardVisualEl.getBoundingClientRect();
+        if (r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < window.innerHeight) {
+          startRect = r;
+        }
+      }
+      if (!startRect) startRect = fallbackRect;
+      if (!startRect) return;
+
+      const endRect = cartBtn.getBoundingClientRect();
+      const startX = startRect.left + startRect.width / 2;
+      const startY = startRect.top + startRect.height / 2;
+      const endX = endRect.left + endRect.width / 2;
+      const endY = endRect.top + endRect.height / 2;
+
+      const size = Math.min(88, Math.max(60, startRect.width * 0.45));
+      const flyer = document.createElement('div');
+      flyer.style.cssText = `
+        position: fixed;
+        left: ${startX - size / 2}px;
+        top: ${startY - size / 2}px;
+        width: ${size}px;
+        height: ${size}px;
+        z-index: 9999;
+        pointer-events: none;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 3px solid #D4AF37;
+        box-shadow: 0 18px 36px -6px rgba(9, 21, 38, 0.5);
+        background: #091526;
+      `;
+
+      const sourceImg = cardVisualEl ? cardVisualEl.querySelector('img') : null;
+      if (sourceImg && sourceImg.src && sourceImg.style.display !== 'none') {
+        const clonedImg = document.createElement('img');
+        clonedImg.src = sourceImg.src;
+        clonedImg.style.cssText = 'width:100%;height:100%;object-fit:cover;';
+        flyer.appendChild(clonedImg);
+      } else {
+        const prod = products.find(p => p.id === prodId);
+        const icon = prod ? getCategoryEmoji(prod.category) : '✨';
+        flyer.innerHTML = `<div style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#F3D778;font-weight:900;font-size:24px;"><span>${icon}</span></div>`;
+      }
+
+      document.body.appendChild(flyer);
+
+      const dx = endX - startX;
+      const dy = endY - startY;
+      const arcLift = Math.max(90, Math.abs(dx) * 0.22);
+      const midX = dx * 0.45;
+      const midY = Math.min(dy * 0.45, -arcLift);
+
+      const anim = flyer.animate([
+        { transform: 'translate3d(0px, 0px, 0) scale(1) rotate(0deg)', opacity: 1, offset: 0 },
+        { transform: `translate3d(${midX}px, ${midY}px, 0) scale(0.78) rotate(-10deg)`, opacity: 0.95, offset: 0.48 },
+        { transform: `translate3d(${dx}px, ${dy}px, 0) scale(0.22) rotate(12deg)`, opacity: 0.25, offset: 1 }
+      ], {
+        duration: 650,
+        easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+        fill: 'forwards'
+      });
+
+      anim.onfinish = () => {
+        flyer.remove();
+        cartBtn.classList.remove('animate-cart-bounce');
+        void cartBtn.offsetWidth;
+        cartBtn.classList.add('animate-cart-bounce');
+        setTimeout(() => cartBtn.classList.remove('animate-cart-bounce'), 480);
+      };
+    }
+
+    function addProductToCartLogic(prod, fallbackRect = null) {
+      if (!prod || prod.stock <= 0) return false;
+      const price = Number(prod.price) || 0;
+      if (price <= 0) return false;
+
+      const existing = cart.find(i => i.id === prod.id);
+      if (existing) {
+        if (existing.qty >= prod.stock) {
+          showToast(`「${prod.name}」目前庫存僅餘 ${prod.stock} 件！`, true);
+          return false;
+        }
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id: prod.id,
+          category: prod.category,
+          name: prod.name,
+          spec: prod.spec,
+          imageUrl: prod.imageUrl || '',
+          price: price,
+          maxStock: prod.stock,
+          qty: 1
+        });
+      }
+
+      flyProductToCart(prod.id, fallbackRect);
+      setTimeout(() => {
+        updateCartUI();
+        applyFilters();
+      }, 300);
+      showToast(`已將「${prod.name}」加入購物車`);
+      return true;
+    }
+
+    function quickAddToCart(prodId) {
+      const prod = products.find(p => p.id === prodId);
+      if (prod) addProductToCartLogic(prod);
+    }
+
+    function confirmAddCardToCart() {
+      if (!activeProduct || activeProduct.stock <= 0) return;
+      const targetProd = activeProduct;
+      const modalPreviewEl = document.getElementById('modalVisualPreview');
+      const fallbackRect = modalPreviewEl ? modalPreviewEl.getBoundingClientRect() : null;
+
+      closeCardModal();
+      const added = addProductToCartLogic(targetProd, fallbackRect);
+      if (!added) toggleCartDrawer(true);
+    }
+
+    function changeCartQty(idx, delta) {
+      const item = cart[idx];
+      if (!item) return;
+      const nextQty = item.qty + delta;
+      if (nextQty <= 0) {
+        cart.splice(idx, 1);
+      } else if (nextQty > item.maxStock) {
+        showToast(`「${item.name}」最多可選購 ${item.maxStock} 件`, true);
+        return;
+      } else {
+        item.qty = nextQty;
+      }
+      updateCartUI();
+      applyFilters();
+    }
+
+    function toggleCartDrawer(open) {
+      const overlay = document.getElementById('cartDrawerOverlay');
+      if (open) {
+        overlay.classList.remove('hidden');
+        overlay.classList.add('flex');
+        updateCartUI();
+      } else {
+        overlay.classList.add('hidden');
+        overlay.classList.remove('flex');
+      }
+    }
+
+    function updateCartUI() {
+      const totalCount = cart.reduce((sum, i) => sum + i.qty, 0);
+      document.getElementById('cartBadge').textContent = String(totalCount);
+
+      const listEl = document.getElementById('cartItemsList');
+      const formSec = document.getElementById('checkoutFormSection');
+      const footerEl = document.getElementById('cartDrawerFooter');
+
+      if (cart.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-12 bg-hanyang-ivory rounded-2xl border border-dashed border-hanyang-gold/40">
+            <p class="text-sm font-bold text-hanyang-navy">購物車目前是空的</p>
+            <p class="text-xs text-slate-500 mt-1">請從目錄挑選喜愛的珍饈海味或禮盒</p>
+          </div>
+        `;
+        formSec.classList.add('hidden');
+        footerEl.classList.add('hidden');
+        return;
+      }
+
+      formSec.classList.remove('hidden');
+      footerEl.classList.remove('hidden');
+
+      let totalAmount = 0;
+
+      listEl.innerHTML = cart.map((item, idx) => {
+        totalAmount += item.price * item.qty;
+
+        return `
+          <div class="bg-hanyang-ivory rounded-2xl p-4 border border-hanyang-gold/30 flex items-start justify-between gap-3">
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-1.5">
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-hanyang-navy text-hanyang-goldlight">${item.category}</span>
+                <span class="text-[11px] font-mono text-slate-400">${item.id}</span>
+              </div>
+              <h4 class="text-sm sm:text-base font-serif font-black text-hanyang-navy mt-1">${item.name}</h4>
+              ${item.spec ? `<p class="text-xs text-slate-500 mt-0.5">${item.spec}</p>` : ''}
+              <div class="mt-2">
+                <span class="text-base font-black text-hanyang-golddark">HK$ ${(item.price * item.qty).toLocaleString()}</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col items-end gap-2 shrink-0">
+              <button onclick="changeCartQty(${idx}, -${item.qty})" class="text-slate-400 hover:text-rose-600 p-1 transition" title="移除">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+              </button>
+              <div class="inline-flex items-center border border-hanyang-gold/40 rounded-lg bg-white overflow-hidden">
+                <button onclick="changeCartQty(${idx}, -1)" class="px-2.5 py-0.5 text-xs font-black text-hanyang-navy hover:bg-amber-50">-</button>
+                <span class="px-2.5 py-0.5 text-xs font-extrabold text-hanyang-navy">${item.qty}</span>
+                <button onclick="changeCartQty(${idx}, 1)" class="px-2.5 py-0.5 text-xs font-black text-hanyang-navy hover:bg-amber-50">+</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('cartTotalAmount').textContent = `HK$ ${totalAmount.toLocaleString()}`;
+    }
+
+    function selectPayment(method) {
+      selectedPayment = method;
+      document.querySelectorAll('.pay-opt').forEach(btn => {
+        if (btn.getAttribute('data-pay') === method) {
+          btn.className = 'pay-opt py-2.5 px-3 rounded-xl border-2 border-hanyang-gold bg-amber-50/70 text-hanyang-navy font-extrabold text-xs';
+        } else {
+          btn.className = 'pay-opt py-2.5 px-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs';
+        }
+      });
+    }
+
+    async function submitOrder() {
+      if (cart.length === 0) return;
+
+      const customerName = document.getElementById('custName').value.trim();
+      const customerPhone = document.getElementById('custPhone').value.trim();
+      const customerNote = document.getElementById('custNote').value.trim();
+
+      if (!customerName || !customerPhone) {
+        showToast('請填寫聯絡人姓名及聯絡電話！', true);
+        return;
+      }
+
+      const btn = document.getElementById('submitOrderBtn');
+      const origText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = '正在建立訂單...';
+
+      const orderId = `HY-${new Date().toISOString().slice(2, 10).replace(/-/g, '')}-${Math.floor(1000 + Math.random() * 9000)}`;
+      const totalAmount = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+
+      if (HANYANG_CLOUD_ENDPOINT) {
+        try {
+          const res = await fetch(HANYANG_CLOUD_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              orderId,
+              customerName,
+              customerPhone,
+              paymentMethod: selectedPayment,
+              customerNote,
+              items: cart,
+              totalAmount: totalAmount
+            })
+          });
+          const data = await res.json();
+          if (data.status !== 'ok') throw new Error(data.message || '下單失敗');
+        } catch (err) {
+          showToast(`雲端紀錄同步失敗：${err.message}`, true);
+        }
+      }
+
+      const itemLines = cart.map((i, idx) => {
+        const specStr = i.spec ? ` (${i.spec})` : '';
+        return `${idx + 1}. [${i.id}] ${i.name}${specStr} x${i.qty} — HK$${(i.price * i.qty).toLocaleString()}`;
+      });
+
+      const receipt = [
+        `====================================`,
+        `瀚洋海味有限公司 Ocean Flavor Co., Limited`,
+        `訂單確認單 | WhatsApp：6804 4911`,
+        `電郵：${STORE_EMAIL}`,
+        `訂單編號：${orderId}`,
+        `訂購時間：${new Date().toLocaleString('zh-HK', { hour12: false })}`,
+        `聯絡人：${customerName} (${customerPhone})`,
+        `付款方式：${selectedPayment}`,
+        customerNote ? `送貨 / 備註：${customerNote}` : null,
+        `------------------------------------`,
+        ...itemLines,
+        `------------------------------------`,
+        `訂單總金額：HKD $${totalAmount.toLocaleString()}`,
+        `====================================`
+      ].filter(Boolean).join('\n');
+
+      document.getElementById('orderReceiptText').textContent = receipt;
+      document.getElementById('whatsappReceiptLink').href = `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${encodeURIComponent(receipt)}`;
+      document.getElementById('orderReceiptCard').classList.remove('hidden');
+
+      cart = [];
+      updateCartUI();
+      applyFilters();
+      btn.disabled = false;
+      btn.textContent = origText;
+      showToast(`訂單 ${orderId} 已建立！請按 WhatsApp 傳送明細給我們`);
+    }
+
+    function copyOrderReceipt() {
+      const text = document.getElementById('orderReceiptText').textContent;
+      if (!text) return;
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('已複製訂單明細！');
+      } catch (e) {
+        showToast('複製失敗，請手動選取複製', true);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function showToast(msg, isErr = false) {
+      const container = document.getElementById('toastContainer');
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-bold text-white flex items-center gap-2 animate-fade-up ${
+        isErr ? 'bg-rose-600' : 'bg-hanyang-navy border border-hanyang-gold/50'
+      }`;
+      el.innerHTML = `<span class="w-2 h-2 rounded-full ${isErr ? 'bg-white' : 'bg-hanyang-gold'}"></span><span>${msg}</span>`;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.25s ease';
+        setTimeout(() => el.remove(), 260);
+      }, 3000);
+    }
+
+    // =========================================================================
+    // 7. BACKGROUND SYNC WITH GOOGLE APPS SCRIPT
+    // =========================================================================
+    function findLogoUrlFromLinks(imageLinks) {
+      if (!imageLinks || typeof imageLinks !== 'object') return '';
+      const exactKeys = ['logo', '瀚洋海味有限公司 logo', '瀚洋海味有限公司logo'];
+      for (const k of exactKeys) {
+        if (imageLinks[k]) return imageLinks[k];
+      }
+      for (const [key, url] of Object.entries(imageLinks)) {
+        const lower = key.toLowerCase();
+        if (lower.includes('logo') || lower.includes('瀚洋海味')) {
+          return url;
+        }
+      }
+      return '';
+    }
+
+    async function syncCatalogSilently(showManualToast = false) {
+      if (!HANYANG_CLOUD_ENDPOINT) {
+        if (showManualToast) showToast('請先將 Apps Script 網址填入 HANYANG_CLOUD_ENDPOINT！', true);
+        return;
+      }
+      const syncIcon = document.getElementById('syncBtnIcon');
+      if (syncIcon) syncIcon.classList.add('animate-spin');
+      try {
+        const syncParam = showManualToast ? '&sync=1' : '';
+        const res = await fetch(`${HANYANG_CLOUD_ENDPOINT}?t=${Date.now()}${syncParam}`);
+        const json = await res.json();
+        if (json && json.status === 'ok' && Array.isArray(json.products) && json.products.length > 0) {
+          products = json.products.map((p, i) => ({
+            id: p.id || `HY-${String(i + 1).padStart(3, '0')}`,
+            category: p.category || '精選海味',
+            name: p.name || '',
+            price: Number(p.price) || 0,
+            spec: p.spec || '',
+            stock: p.stock !== undefined ? Number(p.stock) : 10,
+            imageUrl: p.imageUrl || ''
+          }));
+
+          document.getElementById('syncStatusBadge').innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span><span class="truncate">雲端目錄已同步 · 共 ${products.length} 款商品</span>`;
+
+          const logoUrl = findLogoUrlFromLinks(json.imageLinks);
+          if (logoUrl) {
+            const newLogoId = extractDriveId(logoUrl);
+            const logoEl = document.getElementById('brandLogoImg');
+            if (newLogoId && logoEl) {
+              logoEl.setAttribute('data-gdrive-id', newLogoId);
+              logoEl.src = imageBase64Cache.has(newLogoId)
+                ? imageBase64Cache.get(newLogoId)
+                : `https://drive.google.com/thumbnail?id=${newLogoId}&sz=w300`;
+              logoEl.classList.remove('hidden');
+              logoEl.style.display = 'block';
+              const fb = logoEl.parentElement.querySelector('.fallback-graphic');
+              if (fb) fb.style.display = 'none';
+              enqueueDriveImageProxy(newLogoId);
+            }
+          }
+
+          initFilters();
+          applyFilters();
+          syncStickyOffset();
+          if (showManualToast) showToast(`已從 Google Drive 及試算表同步 ${products.length} 款商品！`);
+        }
+      } catch (err) {
+        console.warn('Background catalog fetch skipped:', err);
+        if (showManualToast) showToast('同步失敗，請檢查網路或 Apps Script 部署權限', true);
+      } finally {
+        if (syncIcon) syncIcon.classList.remove('animate-spin');
+      }
+    }
+
+    window.addEventListener('resize', syncStickyOffset);
+    window.addEventListener('DOMContentLoaded', () => {
+      syncStickyOffset();
+      initFilters();
+      applyFilters();
+      if (HANYANG_CLOUD_ENDPOINT) {
+        syncCatalogSilently(false);
+      }
+    });
+  </script>
+</body>
+</html>
